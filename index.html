@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">My<span>Blog</span></div>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">&#9776;</div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Welcome to My Blog</h1>
+    <p>Sharing thoughts on lifestyle, tech, and productivity ✨</p>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <section class="blog-posts">
+      <article class="post">
+        <img src="blogging.png" alt="Blog">
+        <h2 class="post-title">How I Started My Blog</h2>
+        <p class="post-meta">By Divankar | Jan 1, 2025</p>
+        <p class="post-excerpt">
+          Blogging has changed my life in so many ways. In this post, I share my journey and how you can start too...
+        </p>
+        <button class="read-more" data-post="1">Read More</button>
+      </article>
+
+      <article class="post">
+        <img src="computer.png" alt="Productivity">
+        <h2 class="post-title">Top 5 Productivity Hacks</h2>
+        <p class="post-meta">By Divankar | Jan 1, 2025</p>
+        <p class="post-excerpt">
+          Struggling to stay productive? Here are 5 hacks I use daily to maximize efficiency and stay motivated...
+        </p>
+        <button class="read-more" data-post="2">Read More</button>
+      </article>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>About Me</h3>
+      <p>👋 Hi! I'm a passionate blogger who loves writing about lifestyle, tech, and productivity.</p>
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Lifestyle</a></li>
+        <li><a href="#">Tech</a></li>
+        <li><a href="#">Productivity</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Personal Blog | Designed with ❤️</p>
+  </footer>
+
+  <!-- Modal Popup -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-body"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
